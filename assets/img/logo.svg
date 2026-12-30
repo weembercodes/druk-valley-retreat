@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" role="img" aria-label="Druk Valley Retreat">
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M6 40 L32 26 L58 40"/>
+    <path d="M12 34 L32 22 L52 34" opacity=".6"/>
+    <path d="M18 28 L32 18 L46 28"/>
+    <path d="M14 40 V56 H50 V40"/>
+    <path d="M27 56 V46 a5 5 0 0 1 10 0 V56"/>
+  </g>
+  <circle cx="32" cy="10" r="4" fill="#D9A441"/>
+  <text x="70" y="34" font-family="Cormorant Garamond, Georgia, serif" font-size="24" font-weight="600" letter-spacing="3" textLength="172" lengthAdjust="spacingAndGlyphs" fill="currentColor">DRUK VALLEY</text>
+  <text x="71" y="52" font-family="Jost, Arial, sans-serif" font-size="10.5" letter-spacing="5.2" textLength="150" lengthAdjust="spacingAndGlyphs" fill="currentColor" opacity=".75">RETREAT · PARO</text>
+</svg>

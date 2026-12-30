@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check availability | Druk Valley Retreat (concept)</title>
+<meta name="description" content="Choose your dates and room and see an estimate before you send a booking request. Concept website by Ember Codes.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head is-page">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html" aria-label="Druk Valley Retreat, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64">
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M6 40 L32 26 L58 40"/>
+    <path d="M12 34 L32 22 L52 34" opacity=".6"/>
+    <path d="M18 28 L32 18 L46 28"/>
+    <path d="M14 40 V56 H50 V40"/>
+    <path d="M27 56 V46 a5 5 0 0 1 10 0 V56"/>
+  </g>
+  <circle cx="32" cy="10" r="4" fill="#D9A441"/>
+  <text x="70" y="34" font-family="Cormorant Garamond, Georgia, serif" font-size="24" font-weight="600" letter-spacing="3" textLength="172" lengthAdjust="spacingAndGlyphs" fill="currentColor">DRUK VALLEY</text>
+  <text x="71" y="52" font-family="Jost, Arial, sans-serif" font-size="10.5" letter-spacing="5.2" textLength="150" lengthAdjust="spacingAndGlyphs" fill="currentColor" opacity=".75">RETREAT · PARO</text>
+</svg>
+</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a class="btn" href="book.html">Book your stay</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap"><p class="eyebrow">Book</p><h1>Check availability</h1><p>Send us your dates and we reply within a few hours with confirmation and a payment link.</p></div></section>
+<div class="wrap book">
+  <form id="bookform">
+    <div class="grid2"><label class="field"><span>Check in</span><input type="date" name="checkin" required></label><label class="field"><span>Check out</span><input type="date" name="checkout" required></label></div>
+    <div class="grid2"><label class="field"><span>Room</span><select name="room"><option value="valley" data-rate="9800">Valley Room — Nu. 9,800 / night</option><option value="heritage" data-rate="16500">Heritage Suite — Nu. 16,500 / night</option><option value="farmhouse" data-rate="12800">Farmhouse Cottage — Nu. 12,800 / night</option></select></label><label class="field"><span>Guests</span><select name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label></div>
+    <div class="grid2"><label class="field"><span>Full name</span><input name="name" autocomplete="name" required></label><label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label></div>
+    <label class="field"><span>Anything we should know?</span><textarea name="notes" rows="4" placeholder="Arrival time, dietary needs, celebrations"></textarea></label>
+    <p class="notice">This is a concept website: the form does not send anything.</p>
+    <button class="btn" type="submit">Send booking request</button>
+    <p id="thanks" class="notice" hidden>Thank you. On a real site this would now reach the reservations team.</p>
+  </form>
+  <aside class="summary" id="estimate" aria-live="polite"><h2>Your stay</h2><dl>
+    <div><dt>Room</dt><dd id="e-room">—</dd></div><div><dt>Length</dt><dd id="e-nights">—</dd></div><div><dt>Extra guests</dt><dd id="e-extra">—</dd></div><div><dt>Taxes (10%)</dt><dd id="e-tax">—</dd></div><div class="total"><dt>Estimate</dt><dd id="e-total">—</dd></div></dl>
+    <small>Includes breakfast and afternoon tea. Bhutan's Sustainable Development Fee is charged separately as set by the government.</small></aside>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="logo" href="index.html" aria-label="Druk Valley Retreat"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64">
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M6 40 L32 26 L58 40"/>
+    <path d="M12 34 L32 22 L52 34" opacity=".6"/>
+    <path d="M18 28 L32 18 L46 28"/>
+    <path d="M14 40 V56 H50 V40"/>
+    <path d="M27 56 V46 a5 5 0 0 1 10 0 V56"/>
+  </g>
+  <circle cx="32" cy="10" r="4" fill="#D9A441"/>
+  <text x="70" y="34" font-family="Cormorant Garamond, Georgia, serif" font-size="24" font-weight="600" letter-spacing="3" textLength="172" lengthAdjust="spacingAndGlyphs" fill="currentColor">DRUK VALLEY</text>
+  <text x="71" y="52" font-family="Jost, Arial, sans-serif" font-size="10.5" letter-spacing="5.2" textLength="150" lengthAdjust="spacingAndGlyphs" fill="currentColor" opacity=".75">RETREAT · PARO</text>
+</svg>
+</a>
+        <p>A twelve-room retreat above the Paro Chhu, built in the old way with rammed earth, timber and slow mornings.</p></div>
+      <div><p class="foot-h">Visit</p><ul><li>Shaba village, Paro</li><li>Kingdom of Bhutan</li><li>25 minutes from Paro airport</li></ul></div>
+      <div><p class="foot-h">Contact</p><ul><li><a href="mailto:stay@drukvalleyretreat.com">stay@drukvalleyretreat.com</a></li><li>+975 8 271 406</li><li>Reception 7 am – 10 pm</li></ul></div>
+      <div><p class="foot-h">Explore</p><ul><li><a href="rooms.html">Rooms &amp; suites</a></li><li><a href="experiences.html">Experiences</a></li><li><a href="book.html">Check availability</a></li><li><a href="credits.html">Photo credits</a></li></ul></div>
+    </div>
+    <div class="concept"><span>Concept website designed by <a href="https://embercodes.com/?utm_source=concept-site&utm_medium=referral&utm_campaign=druk-valley">Ember Codes</a>. Druk Valley Retreat is not a real business; prices, reviews and contact details are samples.</span><span>&copy; <span id="year">2026</span> Ember Codes</span></div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
